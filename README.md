@@ -5,7 +5,7 @@
 
 ### Contribution
 
-Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You are new to contribution process? For more information about the steps and guides, check out the [First Contribution Guide](https://github.com/firstcontributions/first-contributions) ⭐ 57,026 | 🐛 644 | 📅 2026-11-28.
+Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You are new to contribution process? For more information about the steps and guides, check out the [First Contribution Guide](https://github.com/firstcontributions/first-contributions) ⭐ 57,041 | 🐛 650 | 📅 2026-11-29.
 
 ### Table of Contents
 
@@ -78,7 +78,7 @@ Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You 
     * [Codeforces](https://codeforces.com/)
 
   * **Repo**
-    * ✅ [Coding University](https://github.com/jwasham/coding-interview-university) ⭐ 365,170 | 🐛 27 | 📅 2026-11-07
+    * ✅ [Coding University](https://github.com/jwasham/coding-interview-university) ⭐ 365,197 | 🐛 27 | 📅 2026-11-07
     * [Algorithm solution and summary of Grokking book](https://github.com/msdundar/notes-algorithms) ⭐ 46 | 🐛 0 | 🌐 Python | 📅 2021-01-25
 
   * **Cheat Sheet**
@@ -257,7 +257,7 @@ Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You 
       * [Try Django 3.2 - Python Web Development Tutorial Series by Justin Mitchel](https://www.youtube.com/playlist?list=PLEsfXFp6DpzRMby_cSoWTFw8zaMdTEXgL)
 
     * **Awesome Django**
-      * [Awesome Django](https://github.com/wsvincent/awesome-django#readme) ⭐ 11,312 | 🐛 7 | 🌐 Python | 📅 2026-10-26
+      * [Awesome Django](https://github.com/wsvincent/awesome-django#readme) ⭐ 11,315 | 🐛 7 | 🌐 Python | 📅 2026-10-26
 
     * **Community**
       * [Django Discord group](https://discord.me/unofficial-django)
@@ -283,7 +283,7 @@ Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You 
       * [FastAPI Utilities documentation](https://fastapi-utils.davidmontague.xyz/)
 
     * **Awesome FastAPI**
-      * [Awesome FastAPI](https://github.com/mjhea0/awesome-fastapi#readme) ⭐ 11,795 | 🐛 47 | 📅 2026-08-24
+      * [Awesome FastAPI](https://github.com/mjhea0/awesome-fastapi#readme) ⭐ 11,800 | 🐛 47 | 📅 2026-08-24
 
     * **Community**
       * [FastApi Discord group](https://discord.gg/VQjSZaeJmf)
@@ -446,12 +446,12 @@ Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You 
   * #### Web
 
     * #### Selenium
-      * [Selenium (Main Home)](https://github.com/SeleniumHQ/selenium) ⭐ 34,616 | 🐛 190 | 🌐 Java | 📅 2026-11-28
-      * [Source](https://github.com/SeleniumHQ/selenium/tree/trunk/py) ⭐ 34,616 | 🐛 190 | 🌐 Java | 📅 2026-11-28
-      * [InstaPy](https://github.com/InstaPy/InstaPy) ⭐ 18,457 | 🐛 582 | 🌐 Python | 📅 2026-10-26
-      * [Base](https://github.com/seleniumbase/SeleniumBase) ⭐ 13,288 | 🐛 14 | 🌐 Python | 📅 2026-11-25
+      * [Selenium (Main Home)](https://github.com/SeleniumHQ/selenium) ⭐ 34,620 | 🐛 192 | 🌐 Java | 📅 2026-11-29
+      * [Source](https://github.com/SeleniumHQ/selenium/tree/trunk/py) ⭐ 34,620 | 🐛 192 | 🌐 Java | 📅 2026-11-29
+      * [InstaPy](https://github.com/InstaPy/InstaPy) ⭐ 18,459 | 🐛 582 | 🌐 Python | 📅 2026-10-26
+      * [Base](https://github.com/seleniumbase/SeleniumBase) ⭐ 13,294 | 🐛 12 | 🌐 Python | 📅 2026-11-29
       * [Undetected](https://github.com/ultrafunkamsterdam/undetected-chromedriver) ⭐ 12,918 | 🐛 1,142 | 🌐 Python | 📅 2025-07-05
-      * [Helium](https://github.com/mherrmann/selenium-python-helium) ⭐ 8,335 | 🐛 55 | 🌐 Python | 📅 2026-10-22
+      * [Helium](https://github.com/mherrmann/selenium-python-helium) ⭐ 8,336 | 🐛 55 | 🌐 Python | 📅 2026-10-22
       * [Splinter](https://github.com/cobrateam/splinter) ⭐ 2,747 | 🐛 58 | 🌐 Python | 📅 2025-08-16
       * [Wire](https://github.com/wkeeling/selenium-wire) ⚠️ Archived
       * [Requestium](https://github.com/tryolabs/requestium) ⭐ 1,837 | 🐛 0 | 🌐 Python | 📅 2026-11-23
@@ -461,7 +461,7 @@ Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You 
       * [Documentation](https://www.selenium.dev/selenium/docs/api/py/)
 
     * #### PlayWright
-      * [Source](https://github.com/microsoft/playwright-python) ⭐ 15,139 | 🐛 7 | 🌐 Python | 📅 2026-11-27
+      * [Source](https://github.com/microsoft/playwright-python) ⭐ 15,137 | 🐛 7 | 🌐 Python | 📅 2026-11-27
       * [Documentation](https://playwright.dev/python/docs/intro)
 
     * #### Browser
@@ -481,15 +481,15 @@ Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You 
       * [Documentation](https://docs.pyrogram.org/)
 
     * #### Python Telegram Bot
-      * [Source](https://github.com/python-telegram-bot/python-telegram-bot) ⭐ 29,621 | 🐛 36 | 🌐 Python | 📅 2026-11-27
+      * [Source](https://github.com/python-telegram-bot/python-telegram-bot) ⭐ 29,624 | 🐛 38 | 🌐 Python | 📅 2026-11-27
       * [Documentation](https://python-telegram-bot.readthedocs.io/)
 
     * #### AIOGram
-      * [Source](https://github.com/aiogram/aiogram) ⭐ 5,954 | 🐛 63 | 🌐 Python | 📅 2026-11-28
+      * [Source](https://github.com/aiogram/aiogram) ⭐ 5,954 | 🐛 65 | 🌐 Python | 📅 2026-11-29
       * [Documentation](https://docs.aiogram.dev/)
 
     * #### PyTelegramBotApi
-      * [Source](https://github.com/eternnoir/pyTelegramBotAPI) ⭐ 8,801 | 🐛 7 | 🌐 Python | 📅 2026-11-26
+      * [Source](https://github.com/eternnoir/pyTelegramBotAPI) ⭐ 8,800 | 🐛 5 | 🌐 Python | 📅 2026-11-29
       * [Documentation](https://pytba.readthedocs.io/)
 
     * #### TeleBot
@@ -497,16 +497,16 @@ Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You 
 
   * #### Discord
     * #### DiscordPy
-      * [Source](https://github.com/Rapptz/discord.py) ⭐ 16,215 | 🐛 193 | 🌐 Python | 📅 2026-09-07
+      * [Source](https://github.com/Rapptz/discord.py) ⭐ 16,214 | 🐛 194 | 🌐 Python | 📅 2026-09-07
       * [Documentation](https://discordpy.readthedocs.io)
 
   * #### Instagram
     * #### Instagram-Scraper
       * [Source](https://github.com/realsirjoe/instagram-scraper)
     * #### InstaPy
-      * [Source](https://github.com/InstaPy/InstaPy) ⭐ 18,457 | 🐛 582 | 🌐 Python | 📅 2026-10-26
+      * [Source](https://github.com/InstaPy/InstaPy) ⭐ 18,459 | 🐛 582 | 🌐 Python | 📅 2026-10-26
     * ### Instaloader
-      * [Source](https://github.com/instaloader/instaloader) ⭐ 14,024 | 🐛 66 | 🌐 Python | 📅 2026-11-01
+      * [Source](https://github.com/instaloader/instaloader) ⭐ 14,031 | 🐛 63 | 🌐 Python | 📅 2026-11-29
 
 ## Advanced Topics
 
@@ -600,7 +600,7 @@ Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You 
   * #### MemCached
 
     * **Documentation**
-      * [MemCached Wiki](https://github.com/memcached/memcached/wiki) ⭐ 14,316 | 🐛 144 | 🌐 C | 📅 2026-11-24
+      * [MemCached Wiki](https://github.com/memcached/memcached/wiki) ⭐ 14,316 | 🐛 145 | 🌐 C | 📅 2026-11-28
 
   * #### Apache Cassandra
 
@@ -635,7 +635,7 @@ Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You 
       * [Django ORM documentation](https://docs.djangoproject.com/en/4.2/topics/db/)
 
     * **Tutorial**
-      * [Django ORM examples](https://github.com/django/django/tree/main/tests/queries) ⭐ 91,729 | 🐛 530 | 🌐 Python | 📅 2026-11-27 (in Django's official GitHub repository)
+      * [Django ORM examples](https://github.com/django/django/tree/main/tests/queries) ⭐ 91,818 | 🐛 534 | 🌐 Python | 📅 2026-11-27 (in Django's official GitHub repository)
       * [Using Django ORM Outside Of Framework](https://abdus.dev/posts/django-orm-standalone/)
       * [How to use FastAPI with Django ORM and Admin](https://nsikakimoh.com/blog/fastapi-and-django-orm)
 
@@ -653,7 +653,7 @@ Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You 
       * [Peewee documentation](http://docs.peewee-orm.com/en/latest/index.html)
 
     * **Tutorial**
-      * [Peewee ORM examples](https://github.com/coleifer/peewee/tree/master/examples) ⭐ 12,012 | 🐛 0 | 🌐 Python | 📅 2026-11-26
+      * [Peewee ORM examples](https://github.com/coleifer/peewee/tree/master/examples) ⭐ 12,013 | 🐛 0 | 🌐 Python | 📅 2026-11-26
       * [Peewee tutorial](http://docs.peewee-orm.com/en/latest/peewee/quickstart.html)
 
   * ### Pony
@@ -948,4 +948,4 @@ Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
